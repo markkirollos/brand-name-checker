@@ -3,7 +3,7 @@
   "use strict";
   var $ = function (id) { return document.getElementById(id); };
   var last = null;
-  var SAMPLE = "زعفران\nسحور\nضي القاهرة\nWindow Marketing";
+  var SAMPLE = "زعفران\nسحور\nضي القاهرة\nبيت الياسمين";
 
   function run() {
     var names = $("names").value.split("\n").map(function (s) { return s.trim(); }).filter(Boolean);

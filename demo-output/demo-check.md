@@ -36,15 +36,15 @@
   - facebook: https://www.facebook.com/dyalqahra
   - youtube: https://www.youtube.com/@dyalqahra
 
-## Window Marketing
-- عربي (تقريبي): ويندوو ماركيتينج
-- English (تقريبي): Window Marketing
-- أفضل هاندل: @windowmarketing (نقاط 90)
-- بدائل: @windowmarketing ، @windowmarketingeg ، @windowmarketingofficial ، @windowmarketingco ، @windowmarketinghq ، @getwindowmarketing ، @windowmarketing.co
+## بيت الياسمين
+- عربي (تقريبي): بيت الياسمين
+- English (تقريبي): byt alyasmyn
+- أفضل هاندل: @bytalyasmyn (نقاط 100)
+- بدائل: @bytalyasmyn ، @bytalyasmyneg ، @bytalyasmynofficial ، @bytalyasmynco ، @bytalyasmynhq ، @getbytalyasmyn ، @bytalyasmyn.co
 - لينكات الفحص اليدوي:
-  - instagram: https://www.instagram.com/windowmarketing
-  - tiktok: https://www.tiktok.com/windowmarketing
-  - x: https://www.x.com/windowmarketing
-  - facebook: https://www.facebook.com/windowmarketing
-  - youtube: https://www.youtube.com/@windowmarketing
+  - instagram: https://www.instagram.com/bytalyasmyn
+  - tiktok: https://www.tiktok.com/bytalyasmyn
+  - x: https://www.x.com/bytalyasmyn
+  - facebook: https://www.facebook.com/bytalyasmyn
+  - youtube: https://www.youtube.com/@bytalyasmyn
 
